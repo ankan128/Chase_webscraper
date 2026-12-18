@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 .env
 chase_page.txt
+templates/
+app.py
